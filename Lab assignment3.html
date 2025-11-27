@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background-color: #111;
+      color: white;
+    
+    header {
+      padding: 15px;
+      background-color: #222;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+}
+
+    header h2 {
+      font-size: 20px;
+    }
+
+    nav a {
+      margin-left: 15px;
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #4ea9ff;
+    }
+    .hero {
+      padding: 30px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 350px;
+    }
+
+    .hero-text h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #4ea9ff;
+    }
+
+    .hero img {
+      width: 220px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    .about {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .about-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .about-photo {
+      width: 280px;
+      border-radius: 10px;
+      border: 3px solid #4ea9ff;
+    }
+
+    .about p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .skills {
+      padding: 30px;
+    }
+
+    .skills h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .skill-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 15px;
+    }
+
+    .skill-card {
+      background-color: #222;
+      padding: 15px;
+      text-align: center;
+      border-radius: 6px;
+    }
+
+
+    .projects {
+      padding: 30px;
+    }
+
+    .projects h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .project-card {
+      background-color: #222;
+      padding: 10px;
+      border-radius: 6px;
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+   
+    .contact {
+      padding: 30px;
+    }
+
+    .contact h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .contact form {
+      max-width: 330px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    button {
+      padding: 10px;
+      background-color: #4ea9ff;
+      border: none;
+      color: white;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background-color: #1c74c9;
+    }
+
+   
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #222;
+      margin-top: 30px;
+    }
+
+    
+    @media(max-width: 700px) {
+      .hero {
+        text-align: center;
+        flex-direction: column;
+      }
+
+      .hero img {
+        margin: auto;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+
+  <header>
+    <h2>My Portfolio</h2>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+ 
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <h1>Full Stack Developer</h1>
+      <p>Hello and Welcome to my portfolio website. I love coding and learning new things.</p>
+    </div>
+    <img src= "MY photo.1.jpg " alt="My photo">
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+
+    <div class="about-box">
+      <img src=  "MY photo.1.jpg " alt = "My Photo" class="about-photo">
+
+      <p>
+        I am a 1st year student and I am learning new things every single day.
+        The small things I have done till now, you can see them below in my projects.
+        I love improving my skills, trying new technologies, and growing step by step.
+      </p>
+    </div>
+  </section>
+
+ 
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-box">
+      <div class="skill-card">HTML</div>
+      <div class="skill-card">CSS</div>
+      <div class="skill-card">Python</div>
+      <div class="skill-card">Git</div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <p>Project 1</p>
+      </div>
+
+      <div class="project-card">
+
+        <p>Project 2</p>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+ 
+  <footer>
+    © 2025 My 1st Portfolio 
+  </footer>
+
+</body>
+</html>
